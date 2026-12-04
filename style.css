@@ -238,6 +238,7 @@ html {
 .order-card {
     background-color: #dfba9d; /* Color arena de la tabla */
     border: 2px solid #2c1e14;
+    max-width: 900px;
 }
 
 /* Tabla Estilo Prototipo */
